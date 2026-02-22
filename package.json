@@ -1,0 +1,9 @@
+{
+  "name": "aitool-ppt",
+  "version": "1.0.0",
+  "description": "Claude Code + HTML 기반 프레젠테이션 시스템",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js && start dist/presentation.html"
+  }
+}

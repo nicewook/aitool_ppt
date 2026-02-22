@@ -1,0 +1,100 @@
+:root {
+  /* === Typography === */
+  --font-heading: 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
+  --font-body: 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
+  --font-mono: 'JetBrains Mono', 'D2Coding', 'Consolas', monospace;
+
+  --font-size-title: 3.6rem;
+  --font-size-subtitle: 1.8rem;
+  --font-size-heading: 2.4rem;
+  --font-size-subheading: 1.6rem;
+  --font-size-body: 1.35rem;
+  --font-size-caption: 1rem;
+  --font-size-small: 0.9rem;
+
+  --font-weight-bold: 700;
+  --font-weight-semibold: 600;
+  --font-weight-normal: 400;
+
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.65;
+  --line-height-loose: 1.9;
+
+  /* === Colors === */
+  --color-primary: #a855f7;
+  --color-primary-light: #3b1f5e;
+  --color-primary-dark: #7c3aed;
+
+  --color-secondary: #c084fc;
+  --color-secondary-light: #2e1a47;
+
+  --color-accent: #e879f9;
+  --color-accent-light: #3d1a47;
+
+  --color-success: #34d399;
+  --color-success-light: #0d2e22;
+
+  --color-warning: #fbbf24;
+  --color-warning-light: #2e2008;
+
+  --color-error: #f87171;
+  --color-error-light: #2e0d0d;
+
+  --color-bg: #0f0f1a;
+  --color-bg-alt: #1a1a2e;
+  --color-bg-dark: #07070f;
+
+  --color-text: #e2e8f0;
+  --color-text-muted: #94a3b8;
+  --color-text-light: #64748b;
+  --color-text-inverse: #0f0f1a;
+
+  --color-border: rgba(168, 85, 247, 0.15);
+  --color-border-strong: rgba(168, 85, 247, 0.35);
+
+  /* === Slide Dimensions === */
+  --slide-width: 1280px;
+  --slide-height: 720px;
+  --slide-aspect-ratio: 16 / 9;
+
+  /* === Spacing === */
+  --slide-padding-x: 80px;
+  --slide-padding-y: 60px;
+
+  --spacing-xs: 0.4rem;
+  --spacing-sm: 0.8rem;
+  --spacing-md: 1.4rem;
+  --spacing-lg: 2.4rem;
+  --spacing-xl: 4rem;
+  --spacing-2xl: 6rem;
+
+  /* === Effects === */
+  --border-radius-sm: 6px;
+  --border-radius: 12px;
+  --border-radius-lg: 20px;
+  --border-radius-full: 9999px;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.5);
+  --shadow-elevated: 0 8px 32px rgba(168, 85, 247, 0.2);
+
+  --transition-speed: 0.25s;
+  --transition-ease: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* === Global Reset === */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  font-family: var(--font-heading);
+  color: var(--color-text);
+  background: #07070f;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

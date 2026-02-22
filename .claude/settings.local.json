@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.linkedin.com)",
+      "Bash(cd:*)",
+      "Bash(start:*)",
+      "Bash(cd C:/Users/nicew/projects/aitool_ppt && node build.js --deck default 2>&1)",
+      "Bash(cd C:/Users/nicew/projects/aitool_ppt && node build.js --deck testdeck 2>&1)",
+      "Bash(cd C:/Users/nicew/projects/aitool_ppt && node md2slides.js decks/man.md 2>&1)",
+      "Bash(cd C:/Users/nicew/projects/aitool_ppt && node build.js --deck man 2>&1)"
+    ]
+  }
+}
